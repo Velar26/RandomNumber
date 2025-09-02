@@ -1,0 +1,16 @@
+{
+  "name": "render-express-api",
+  "version": "1.0.0",
+  "description": "Simple Express API for Render deployment task",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
